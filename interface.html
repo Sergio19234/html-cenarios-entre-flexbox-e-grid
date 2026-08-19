@@ -4,6 +4,40 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>A mesma interface na versão flexbox e na versão GRID</title>
+  <style>
+    .versao {
+      margin-bottom: 40px;
+    }
+
+    .container {
+      gap: 16px;
+      padding: 16px;
+      border: 2px solid #ddd;
+    }
+
+    /* Versão Flexbox */
+    .flex {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .flex .item {
+      flex: 1 1 200px;
+    }
+
+    /* Versão Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .item {
+      padding: 30px;
+      background: #eee;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
   <header>
