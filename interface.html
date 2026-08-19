@@ -3,20 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interface que muda entre flexbox e GRID</title>
+  <title>A mesma interface na versão flexbox e na versão GRID</title>
+  <style>
+    .versao {
+      margin-bottom: 40px;
+    }
+
+    .container {
+      gap: 16px;
+      padding: 16px;
+      border: 2px solid #ddd;
+    }
+
+    /* Versão Flexbox */
+    .flex {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .flex .item {
+      flex: 1 1 200px;
+    }
+
+    /* Versão Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .item {
+      padding: 30px;
+      background: #eee;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>Interface que muda entre flexbox e GRID</h1>
+    <h1>Interface // flexbox e GRID</h1>
   </header>
   <main>
-    <button id="toggle">Alternar layout</button>
-    
-    <div id="container" class="flex-layout">
-      <div class="item">1</div>
-      <div class="item">2</div>
-      <div class="item">3</div>
-      <div class="item">4</div>
-    </div>
+    <section class="versao">
+      <h2>Versão com Flexbox</h2>
+  
+      <div class="container flex">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+        <div class="item">Item 5</div>
+        <div class="item">Item 6</div>
+      </div>
+    </section>
+  
+    <section class="versao">
+      <h2>Versão com Grid</h2>
+  
+      <div class="container grid">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+        <div class="item">Item 5</div>
+        <div class="item">Item 6</div>
+      </div>
+    </section>
   </main>
 </body>
